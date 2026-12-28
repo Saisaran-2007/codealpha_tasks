@@ -1,6 +1,68 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Voca • Translation Studio</title><link rel="stylesheet" href="style.css"></head><body>
-<header><div class="brand"><span class="logo">V</span><strong>voca<span>.</span></strong></div><span class="pill">Translation studio</span></header>
-<main><div class="intro"><p class="eyebrow">LANGUAGE WITHOUT BARRIERS</p><h1>Find the right words<span>.</span></h1><p>Translate text across languages, instantly and simply.</p></div>
-<section class="workspace"><div class="toolbar"><label>From<select id="source" aria-label="Source language"></select></label><button id="swap" class="swap" title="Swap languages" aria-label="Swap languages">⇄</button><label>To<select id="target" aria-label="Target language"></select></label></div>
-<div class="panes"><div class="pane"><label for="input">Original text</label><textarea id="input" placeholder="Type or paste a sentence…"></textarea><div class="foot"><span id="count">0 / 500 bytes</span><button id="clear" class="sub">Clear</button></div></div><div class="pane result"><label for="output">Translation</label><textarea id="output" readonly placeholder="Your translation appears here"></textarea><div class="foot"><span>Translated text</span><div><button id="speak" class="sub">Listen</button><button id="copy" class="sub">Copy</button></div></div></div></div><div class="actions"><p id="status" role="status">Text is sent to MyMemory. Avoid sensitive information.</p><button id="translate" class="primary">Translate →</button></div></section>
-<div class="examples"><span>Try a phrase</span><button class="sample">Good morning!</button><button class="sample">Where is the railway station?</button><button class="sample">Thank you for your help.</button></div><footer>CodeAlpha • AI Internship Task 1 · MyMemory REST API</footer></main><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ff">
+  <title>Voca — Words without borders</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Voca home"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span>voca<span class="brand-dot">.</span></span></a>
+    <nav aria-label="Main navigation"><a href="#translator">Translator</a><a href="#history">Recent</a></nav>
+    <button type="button" class="theme-button" id="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false"><span id="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Dark mode</span></button>
+  </header>
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="kicker"><span class="live-dot"></span> 15 languages, one voice.</div>
+        <h1>Words without<br><em>borders.</em></h1>
+        <p>Say what you mean, wherever you are. Translate, listen and discover a world beyond your language.</p>
+        <a class="hero-link" href="#translator">Start translating <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="language-art" aria-hidden="true">
+        <div class="orb-ring ring-one"></div><div class="orb-ring ring-two"></div><div class="orb-ring ring-three"></div>
+        <div class="world-orb"><span class="orb-longitude"></span><span class="orb-latitude"></span><span class="orb-word">Aa</span></div>
+        <div class="word-float hello"><small>ENGLISH</small><strong>Hello.</strong></div>
+        <div class="word-float tamil"><small>TAMIL</small><strong>வணக்கம்</strong></div>
+        <div class="word-float japanese"><small>JAPANESE</small><strong>こんにちは</strong></div>
+        <span class="spark spark-one">✦</span><span class="spark spark-two">✳</span><span class="spark spark-three">✧</span>
+      </div>
+    </section>
+
+    <section class="workspace" id="translator" aria-labelledby="workspace-title">
+      <div class="workspace-top"><div class="section-title"><span class="mini-mark" aria-hidden="true">Aa</span><div><h2 id="workspace-title">Translation studio</h2><p id="pair-label">Choose your languages</p></div></div><span class="shortcut">Ctrl / ⌘ + Enter</span></div>
+      <div class="toolbar">
+        <label>Translate from<select id="source" aria-label="Source language"></select></label>
+        <button type="button" id="swap" class="swap" title="Swap languages" aria-label="Swap languages"><span aria-hidden="true">⇄</span></button>
+        <label>Translate to<select id="target" aria-label="Target language"></select></label>
+      </div>
+      <div class="panes">
+        <div class="pane">
+          <div class="pane-heading"><label for="input">Original text</label><button type="button" id="clear" class="text-button">Clear</button></div>
+          <textarea id="input" placeholder="Type or paste something to translate…" spellcheck="true"></textarea>
+          <div class="pane-footer"><div class="count-wrap"><div class="progress-track" aria-hidden="true"><i id="count-bar"></i></div><span id="count">0 / 500 bytes</span></div><button type="button" id="paste" class="mini-button" title="Paste from clipboard">Paste</button></div>
+        </div>
+        <div class="pane result" id="result-pane">
+          <div class="pane-heading"><label for="output">Translation</label><span class="result-label" id="result-label"><span class="live-dot"></span> Ready</span></div>
+          <textarea id="output" readonly placeholder="Your words, in another language."></textarea>
+          <div class="pane-footer"><span class="output-note">Translated text</span><div class="inline-actions"><button type="button" id="speak" class="mini-button" disabled><span aria-hidden="true">◖))</span> Listen</button><button type="button" id="copy" class="mini-button" disabled><span aria-hidden="true">▢</span> Copy</button></div></div>
+          <div class="loading-sheen" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="actions"><p id="status" role="status">Choose languages and enter text.</p><button type="button" id="translate" class="primary" disabled><span class="translate-text">Translate</span><span class="button-arrow" aria-hidden="true">→</span></button></div>
+    </section>
+
+    <section class="examples" aria-labelledby="examples-title"><div class="examples-heading"><h2 id="examples-title">Try a phrase</h2><p>Tap to bring a phrase into the translator.</p></div><div class="sample-list">
+      <button type="button" class="sample" data-phrase="Good morning!"><span class="sample-icon sun" aria-hidden="true">☀</span><span>Good morning!</span><b aria-hidden="true">↗</b></button>
+      <button type="button" class="sample" data-phrase="Where is the railway station?"><span class="sample-icon train" aria-hidden="true">⌘</span><span>Where is the railway station?</span><b aria-hidden="true">↗</b></button>
+      <button type="button" class="sample" data-phrase="Thank you for your help."><span class="sample-icon heart" aria-hidden="true">♡</span><span>Thank you for your help.</span><b aria-hidden="true">↗</b></button>
+    </div></section>
+    <section class="history" id="history" aria-labelledby="history-title"><div class="history-head"><div><h2 id="history-title">Recent translations</h2><p>Only kept in this tab during your session.</p></div><button type="button" class="text-button" id="clear-history" disabled>Clear history</button></div><div id="history-list" class="history-list"><p class="empty-history">Your completed translations will appear here.</p></div></section>
+    <footer><span>Voca · CodeAlpha AI Internship</span><span>Translation by MyMemory · Avoid entering sensitive text.</span></footer>
+  </main>
+</body>
+</html>
