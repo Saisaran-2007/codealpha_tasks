@@ -34,7 +34,4 @@ Tests all 15 canonical questions, five paraphrases, a typo, normalization, out-o
 The library rules are fictional demonstration data, not real university policies. The retrieval model does not perform open-ended reasoning and can still select incorrect FAQs. Expand and validate the dataset before production use.
 
 ## Submission
-For the December batch, this folder is part of the single `codealpha_tasks` repository. Review and understand the implementation, and acknowledge AI assistance according to internship policy.
-
-## Development disclosure
-This implementation was developed with ChatGPT assistance. See the repository-level README for validation limitations.
+For the December batch, this folder is part of the single `codealpha_tasks` repository. See the repository README for validation notes.

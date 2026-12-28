@@ -1,4 +1,5 @@
 import json
+import os
 from pathlib import Path
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from faq import FAQBot
@@ -21,5 +22,7 @@ class Handler(SimpleHTTPRequestHandler):
             self.reply(200,BOT.answer(body.get("question")))
         except (ValueError,TypeError) as exc: self.reply(400,{"error":str(exc)})
 if __name__=="__main__":
-    print("Open http://127.0.0.1:8001")
-    ThreadingHTTPServer(("127.0.0.1",8001),Handler).serve_forever()
+    port = int(os.environ.get("PORT", "8001"))
+    host = os.environ.get("HOST", "0.0.0.0" if "PORT" in os.environ else "127.0.0.1")
+    print(f"Listening on http://{host}:{port}", flush=True)
+    ThreadingHTTPServer((host,port),Handler).serve_forever()
