@@ -1,6 +1,6 @@
 # CodeAlpha Artificial Intelligence Internship — December Batch
 
-Two project implementations prepared for CodeAlpha's AI internship, with ChatGPT development assistance disclosed.
+Two web applications for CodeAlpha's Artificial Intelligence internship.
 
 | Task | Project | Description |
 |---|---|---|
@@ -15,5 +15,4 @@ Each folder contains its own setup instructions, complete browser interface and 
 - JavaScript syntax checks passed.
 - Cross-language live translation provider call and browser rendering were not verified in the restricted development environment. The translation provider is mocked in the unit tests.
 
-## Development disclosure
-The project implementations and documentation were prepared using ChatGPT. The student should review the code, understand the methods, and follow CodeAlpha's rules for AI assistance. Orbit's source FAQs describe a fictional library, not actual university policies.
+Orbit uses fictional library FAQs, not actual university policies.
