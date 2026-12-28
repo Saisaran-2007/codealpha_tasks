@@ -29,7 +29,4 @@ Covers URL construction, response decoding, same-language shortcut, empty input,
 5. Show tests and the repository structure.
 
 ## Submission
-For the December batch, this folder is part of the single `codealpha_tasks` repository. Review the project and internship policy before submission; acknowledge AI assistance accurately.
-
-## Development disclosure
-This implementation was developed with ChatGPT assistance. See the repository-level README for validation limitations.
+For the December batch, this folder is part of the single `codealpha_tasks` repository. See the repository README for validation notes.

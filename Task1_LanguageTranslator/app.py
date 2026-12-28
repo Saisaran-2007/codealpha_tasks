@@ -1,6 +1,7 @@
 """A local HTTP translation application using MyMemory's REST API."""
 import html
 import json
+import os
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -51,5 +52,7 @@ class Handler(SimpleHTTPRequestHandler):
         except (ValueError,TypeError,KeyError) as exc: self.reply(400,{"error":str(exc)})
         except RuntimeError as exc: self.reply(502,{"error":str(exc)})
 if __name__=="__main__":
-    print("Open http://127.0.0.1:8000")
-    ThreadingHTTPServer(("127.0.0.1",8000),Handler).serve_forever()
+    port = int(os.environ.get("PORT", "8000"))
+    host = os.environ.get("HOST", "0.0.0.0" if "PORT" in os.environ else "127.0.0.1")
+    print(f"Listening on http://{host}:{port}", flush=True)
+    ThreadingHTTPServer((host,port),Handler).serve_forever()
