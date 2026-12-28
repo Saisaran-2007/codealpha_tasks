@@ -1,0 +1,17 @@
+[
+{"question":"What are the library opening hours?","aliases":["When does the library open?","What time does the library close?","opening hours","library timing"],"answer":"Orbit Library is open Monday–Friday from 8 AM to 8 PM and Saturday from 9 AM to 5 PM. It is closed on Sundays."},
+{"question":"How do I become a member?","aliases":["How to register for membership","How can I join the library?","get library card"],"answer":"Bring your student ID to the membership desk and complete the registration form. Membership is free for students."},
+{"question":"How many books can I borrow?","aliases":["book borrowing limit","maximum books allowed","number of books checkout"],"answer":"Student members may borrow up to five books at a time."},
+{"question":"How long can I keep borrowed books?","aliases":["loan period","book due date","how many days can I borrow books"],"answer":"The standard loan period is 14 days from the checkout date."},
+{"question":"How can I renew a book?","aliases":["extend book loan","renew borrowed books online","renewal process"],"answer":"Use the member portal or visit the circulation desk before the due date. Books can be renewed twice if there are no waiting reservations."},
+{"question":"What happens if I return books late?","aliases":["late fee","overdue fine","penalty for overdue book"],"answer":"An overdue fee of ₹2 per book per day applies in this demonstration library policy. Return the item at the circulation desk."},
+{"question":"How do I reserve an unavailable book?","aliases":["reserve book","place hold on checked out book","book waiting list"],"answer":"Search the catalog and choose Reserve. The member portal will notify you once the book becomes available."},
+{"question":"Can I book a study room?","aliases":["reserve group room","study room booking","book quiet room"],"answer":"Study rooms can be booked for two-hour slots through the member portal, subject to availability."},
+{"question":"Is Wi-Fi available?","aliases":["internet access","wifi password","wireless network"],"answer":"Free Wi-Fi is available throughout the demonstration library. Ask the help desk for guest access instructions."},
+{"question":"Are e-books available?","aliases":["digital books","online ebooks","electronic resources"],"answer":"Members can access the digital collection through the member portal, including e-books and selected journals."},
+{"question":"What if I lose my library card?","aliases":["lost card","replace membership card","missing library ID"],"answer":"Report the lost card at the membership desk. Staff will deactivate the old card and issue a replacement."},
+{"question":"How do I contact library staff?","aliases":["help desk contact","speak to librarian","contact support"],"answer":"Visit the library help desk during opening hours for assistance with accounts, borrowing, and reservations."},
+{"question":"Can I print or scan documents?","aliases":["printing facility","scanner","photocopy documents"],"answer":"A shared printer and scanner are available near the help desk. Ask staff about operating instructions."},
+{"question":"Can visitors enter the library?","aliases":["guest access","non student visitor","visitor pass"],"answer":"Visitors may request a day pass at reception and use reading areas. Borrowing privileges require membership."},
+{"question":"How do I search for a book?","aliases":["find books","search library catalog","locate a title"],"answer":"Use the catalog to search by title, author, subject or ISBN. Check the shelf location and availability before visiting."}
+]
