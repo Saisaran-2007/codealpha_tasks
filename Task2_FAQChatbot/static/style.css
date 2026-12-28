@@ -10,3 +10,35 @@
 @media(max-width:950px){.site-header{padding:19px 23px}.shell{padding:19px 23px 0}.chatwork{grid-template-columns:minmax(0,1fr) 290px}.orbit-art{transform:scale(.87);transform-origin:center}.hero h1{font-size:clamp(45px,7.3vw,72px)}.explorer{padding:19px 14px 14px}.suggestion-list{max-height:335px}.filters button{padding:5px 7px}}
 @media(max-width:700px){.site-header{padding:14px 16px}.shell{padding:12px 14px 0}.brand{font-size:26px}.brand-symbol{width:35px;height:35px}.header-label{display:none}.new-chat{padding:8px 10px;font-size:12px}.hero{grid-template-columns:1fr;min-height:unset;gap:3px;margin-bottom:22px}.hero h1{font-size:clamp(47px,12vw,69px);margin:12px 0 8px}.hero p{font-size:14px;line-height:1.55}.orbit-art{height:160px;transform:scale(.86);transform-origin:center}.planet{width:112px;height:112px}.planet-face{gap:12px}.planet-face i{height:19px;width:9px}.outer-orbit{width:250px;height:94px}.inner-orbit{width:200px;height:130px}.label-one{top:4%;left:5%}.label-two{right:-2%;top:38%}.label-three{bottom:2%;left:6%}.orbit-label{font-size:10px;padding:7px 9px}.chatwork{grid-template-columns:1fr;border-radius:19px}.chathead{padding:14px 15px;gap:8px}.assistant-id h2{font-size:15px}.avatar{width:37px;height:37px}.messages{height:350px;padding:17px 13px;gap:13px}.message-row{max-width:96%;gap:6px}.message-avatar{width:24px;height:24px;font-size:13px}.bubble{padding:9px 11px}.bubble p{font-size:13px}.composer{padding:13px 13px 15px}.composer input{padding:8px 5px;font-size:13px}.composer button{padding:10px 11px;gap:7px}.explorer{padding:16px 14px;border-left:0;border-top:1px solid var(--line)}.explorer-top{margin-bottom:10px}.suggestion-list{max-height:205px}.filters{gap:6px}.filters button{font-size:11px}.suggestion{font-size:12px;padding:10px}.explorer-footer{padding-top:11px}footer{padding:17px 0;flex-direction:column;gap:5px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Cinematic photo backdrop: subtle automatic dolly + pointer-reactive parallax. */
+.hero.cinematic{position:relative;isolation:isolate;overflow:hidden;border-radius:27px;min-height:390px;padding:44px 40px 54px;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:22px;box-shadow:0 22px 65px #0a071329;background:#1d2341}
+.scene{position:absolute;inset:-22px;z-index:-3;overflow:hidden;pointer-events:none;transform:translate3d(var(--scene-x,0px),var(--scene-y,0px),0);transition:transform .85s cubic-bezier(.2,.8,.2,1);will-change:transform}
+.scene-image{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 52%;animation:cinematic-dolly 21s ease-in-out infinite alternate;will-change:transform}
+.scene-scrim{position:absolute;inset:0;z-index:-2;pointer-events:none}
+.hero.cinematic .hero-copy{position:relative;z-index:1}
+.motion-toggle{position:absolute;z-index:3;bottom:15px;right:15px;border:1px solid #ffffff40;background:#111625ac;backdrop-filter:blur(10px);border-radius:30px;padding:8px 12px;color:#fff;display:flex;align-items:center;gap:7px;font-size:11px;font-weight:650;letter-spacing:.02em}
+.motion-toggle:hover{background:#29354bd9;border-color:white}
+.motion-toggle span{font-size:14px;line-height:1}
+.cinematic.motion-paused .scene-image,.cinematic.motion-paused .word-float,.cinematic.motion-paused .orbit-label,.cinematic.motion-paused .sky-particles span{animation-play-state:paused!important}
+.cinematic.motion-paused .scene{transform:none;transition:none}
+@keyframes cinematic-dolly{0%{transform:scale(1.04) translate3d(-.7%,.3%,0)}100%{transform:scale(1.17) translate3d(2%,-1%,0)}}
+@media(max-width:800px){.hero.cinematic{padding:30px 24px 54px;min-height:340px;gap:10px;border-radius:22px}}
+@media(max-width:700px){.hero.cinematic{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;min-height:365px;padding:25px 21px 54px;gap:20px}.scene-image{object-position:65% center}.motion-toggle{bottom:12px;right:12px}.hero.cinematic .hero-copy{max-width:100%}}
+@media(prefers-reduced-motion:reduce){.scene,.scene-image{animation:none!important;transform:none!important;transition:none!important}.motion-toggle{display:none}}
+
+.hero.cinematic{margin-bottom:25px;border:1px solid #2f4562;min-height:375px}
+.hero.cinematic .scene-image{object-position:67% 55%;animation-duration:27s}
+.hero.cinematic .scene-scrim{background:linear-gradient(95deg,#070f1cde 0%,#0a1324bc 34%,#09172835 68%,#02071105 100%),linear-gradient(0deg,#080c166b,transparent 46%)}
+.hero.cinematic h1{font-size:clamp(48px,6.1vw,83px);text-shadow:0 4px 24px #0308179a}
+.hero.cinematic p{color:#dfebffdf;max-width:430px}
+.hero.cinematic .hero-kicker{color:#affff0;text-shadow:0 2px 14px #021010}
+.hero.cinematic .orbit-art{height:260px;transform:none;animation:none;position:relative}
+.hero.cinematic .orbit-label{background:#061c34b0;border-color:#bee9ff4f;backdrop-filter:blur(12px);color:#f4f8ff;animation:orbit-drift 8s ease-in-out infinite alternate}
+.hero.cinematic .label-one{top:10%;left:8%}.hero.cinematic .label-two{right:3%;top:46%;animation-delay:-3s}.hero.cinematic .label-three{bottom:8%;left:19%;animation-delay:-5s}
+.sky-particles{position:absolute;inset:0;pointer-events:none}
+.sky-particles span{position:absolute;width:3px;height:3px;background:#d8faff;border-radius:50%;box-shadow:0 0 11px 3px #55b8ff;animation:sky-shimmer 3.2s ease-in-out infinite}
+.sky-particles span:nth-child(1){left:29%;top:20%}.sky-particles span:nth-child(2){left:72%;top:10%;animation-delay:-1.5s}.sky-particles span:nth-child(3){left:83%;top:74%;animation-delay:-2s}.sky-particles span:nth-child(4){left:15%;top:75%;animation-delay:-.7s}.sky-particles span:nth-child(5){left:51%;top:50%;animation-delay:-2.6s}
+@keyframes sky-shimmer{0%,100%{opacity:.24;transform:scale(.6)}50%{opacity:1;transform:scale(1.15)}}
+@keyframes orbit-drift{from{transform:translateY(0)}to{transform:translateY(-10px)}}
+@media(max-width:700px){.hero.cinematic{min-height:340px;padding-bottom:53px}.hero.cinematic h1{font-size:clamp(45px,11.2vw,65px)}.hero.cinematic p{font-size:14px}.hero.cinematic .orbit-art{height:81px}.hero.cinematic .label-one{left:0;top:0%}.hero.cinematic .label-two{right:0;top:26%}.hero.cinematic .label-three{left:24%;bottom:-3%}.hero.cinematic .scene-scrim{background:linear-gradient(90deg,#081326d9,#09182e80),linear-gradient(0deg,#050910a0,transparent 50%)}}

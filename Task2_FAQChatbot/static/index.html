@@ -4,8 +4,9 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#0b1020">
   <title>Orbit — Library companion</title>
-  <link rel="stylesheet" href="style.css?v=b47b03373246">
-  <script src="app.js?v=d1948e6469ff" defer></script>
+  <link rel="stylesheet" href="style.css?v=c27838ba1121">
+  <script src="faq-engine.js?v=95d2e59cd28f" defer></script>
+  <script src="app.js?v=f1bab090bee2" defer></script>
 </head>
 <body>
   <div class="ambient" aria-hidden="true"></div>
@@ -15,9 +16,12 @@
     <button type="button" id="reset" class="new-chat"><span aria-hidden="true">＋</span> New chat</button>
   </header>
   <main class="shell">
-    <section class="hero">
+    <section class="hero cinematic">
+      <div class="scene" aria-hidden="true"><img class="scene-image" src="observatory.webp?v=a65314891629" alt="" fetchpriority="high" decoding="async"></div>
+      <div class="scene-scrim" aria-hidden="true"></div>
       <div class="hero-copy"><div class="hero-kicker"><span class="signal-dot"></span> Your library, connected</div><h1>Curiosity has<br>its own <em>orbit.</em></h1><p>Ask a question. Explore library services. Get a matching answer from Orbit's curated FAQ knowledge base.</p></div>
-      <div class="orbit-art" aria-hidden="true"><div class="star-field"></div><div class="outer-orbit"><span></span></div><div class="inner-orbit"><span></span></div><div class="planet"><div class="planet-sheen"></div><div class="planet-face"><i></i><i></i><b></b></div></div><div class="orbit-label label-one"><span class="signal-dot"></span> Membership</div><div class="orbit-label label-two"><span class="signal-dot"></span> Borrowing</div><div class="orbit-label label-three"><span class="signal-dot"></span> Resources</div></div>
+      <div class="orbit-art" aria-hidden="true"><div class="sky-particles"><span></span><span></span><span></span><span></span><span></span></div><div class="orbit-label label-one"><span class="signal-dot"></span> Membership</div><div class="orbit-label label-two"><span class="signal-dot"></span> Borrowing</div><div class="orbit-label label-three"><span class="signal-dot"></span> Resources</div></div>
+      <button class="motion-toggle" type="button" aria-pressed="false" aria-label="Pause background animation"><span aria-hidden="true">Ⅱ</span> Pause motion</button>
     </section>
     <section class="chatwork" aria-label="Orbit FAQ assistant">
       <div class="chat">
